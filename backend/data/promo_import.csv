@@ -1,0 +1,3 @@
+promo_code,label,description,source_unique_id,start_date,end_date,minimum_purchase,valid_with_other_promos,sort_order,active,redeem_type,redeem_tracking_behavior,redeem_tracking_period,redeem_limit,discount_type,discount_amount,apply_to_product,apply_to_shipping,apply_to_handling,apply_to_tax
+DCHART,$50 Off,DCHART | $50 Off | Exp: 8/10/26 | send to Matt Felton,,8/10/2025,8/10/2026,,TRUE,,TRUE,User Redemption Limit,Track at Order Level,Forever,1,Flat Amount Per Order,50,TRUE,TRUE,TRUE,FALSE
+CADUEH,$50 Off,CADUEH | $50 Off | Exp: 8/10/26 | send to Matt Felton,,8/10/2025,8/10/2026,,TRUE,,TRUE,User Redemption Limit,Track at Order Level,Forever,1,Flat Amount Per Order,50,TRUE,TRUE,TRUE,FALSE
